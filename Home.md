@@ -1,0 +1,3 @@
+Welcome to the Project-EasyInfra wiki!
+
+This Project started in Sept 2014 with a idea of providing Sensing as Service. The idea is to provide sensing traffic in Bangalore as service. Documentation is in progress. Please wait....
